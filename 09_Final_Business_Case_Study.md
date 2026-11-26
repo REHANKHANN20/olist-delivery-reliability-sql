@@ -59,7 +59,7 @@ Joining raw `orders`, `order_items`, and `order_payments` produced **115,030 row
 - Review comparisons used the **order-level average review score**; “poor rating” means an average score **≤ 2**. **646 eligible orders** had no matching reviews.
 - This is a **historical, independent portfolio analysis**, not work commissioned by Olist. No carrier root-cause data, causal experiment, predictive AI model, or proven savings were available. Monthly trend conclusions were not finalized from independently validated corrected results.
 
-## 30-Second Interview Explanation
+## Short Explanation
 
 > “I built an end-to-end MySQL project on Olist's public marketplace data. I imported and validated nine tables, then examined delivery performance by location, sellers, customer ratings, and freight. The overall late rate was 6.77%, but RJ performed worse at 12.11%. Late deliveries were associated with much poorer customer reviews. I also caught a JOIN issue that could heavily overstate financial totals. My recommendation was targeted operational investigation and a measurable pilot, rather than assuming the cause.”
 
